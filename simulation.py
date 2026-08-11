@@ -24,14 +24,6 @@ def run_trial(k, n, p):
     return outcome, rounds
     
 
-result = run_trial(10, 20, 0.5)
-print(result)
-result = run_trial(10, 20, 0.5)
-print(result)
-result = run_trial(10, 20, 0.5)
-print(result)
-
-
 def run_simulations(num_trials, k, n, p):
     wins = 0
     total_rounds = 0
@@ -40,9 +32,7 @@ def run_simulations(num_trials, k, n, p):
         if outcome == 'win':
             wins += 1
         total_rounds += rounds
-        win_rate = wins / num_trials
-        average_rounds = total_rounds / num_trials
+
+    win_rate = wins / num_trials
+    average_rounds = total_rounds / num_trials
     return {'win_rate': win_rate, 'average_rounds_to_end': average_rounds}
-    
-results = run_simulations(1000, 10, 20, 0.5)
-print(results)  
